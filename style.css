@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    background: #fff0f3;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* MAIN WRAPPER */
+.main {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+/* GIF SECTION */
+.gifSection {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 1 / 1;
+    background: 
+      url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYndicGU2NnNtZG43dDc5aXg0YjZ4azd2Nzl1MGdud3JqOTc5bnljcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SYo1DFS8NLhhqzzjMU/giphy.gif")
+      center / contain no-repeat;
+    border-radius: 20px;
+}
+
+/* QUESTION */
+.question {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    color: #ff4d6d;
+    padding: 0.5rem;
+   
+}
+
+/* BUTTON SECTION */
+.buttonSection {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+    flex-wrap: wrap;
+    /* background-color: red; */
+}
+
+/* BUTTONS (future-proof) */
+.buttonSection button {
+    padding: 0.8rem 1.8rem;
+    border-radius: 30px;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.yes{
+    background-color: #ff4c70;
+    color: #ffffff;
+}
+
+.no{
+    background-color: #b3b3b3;
+}
+.thankyou{
+        background-color: #b3b3b3;
+
+}
+
+.yes:hover{
+    background-color: #fa3e64;
+}
+
+/* TABLETS */
+@media (min-width: 768px) {
+    .main {
+        gap: 2rem;
+    }
+
+    .gifSection {
+        max-width: 320px;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+    .gifSection {
+        max-width: 360px;
+    }
+}
+
